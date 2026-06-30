@@ -1,0 +1,21 @@
+* text=auto
+
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.STEP binary
+*.step binary
+*.x_t binary
+*.wbpj binary
+*.wbdp binary
+*.agdb binary
+*.mshdb binary
+*.xlsx binary
+*.pdf binary
+
+*.txt text eol=lf
+*.geo text eol=lf
+*.md text eol=lf
+*.wbjn text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

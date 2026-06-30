@@ -1,0 +1,31 @@
+# encoding: utf-8
+# 2024 R1
+SetScriptVersion(Version="24.1.144")
+template1 = GetTemplate(TemplateName="Fluid Flow")
+system1 = template1.CreateSystem()
+geometry1 = system1.GetContainer(ComponentName="Geometry")
+geometry1.Edit()
+geometry1.Exit()
+geometryProperties1 = geometry1.GetGeometryProperties()
+geometryProperties1.GeometryImportAnalysisType = "AnalysisType_2D"
+geometry1.Edit()
+geometry1.Exit()
+meshComponent1 = system1.GetComponent(Name="Mesh")
+meshComponent1.Refresh()
+meshComponent1.Refresh()
+geometry1.Edit()
+geometry1.Exit()
+meshComponent1.Refresh()
+meshComponent1.Reset()
+meshComponent1.Reset()
+meshComponent1.Refresh()
+meshComponent1.Refresh()
+geometry1.Edit()
+geometry1.Exit()
+meshComponent1.Refresh()
+meshComponent1.Reset()
+meshComponent1.Clean()
+geometryProperties1.GeometryImportAnalysisType = "AnalysisType_3D"
+meshComponent1.Refresh()
+geometryProperties1.GeometryImportAnalysisType = "AnalysisType_2D"
+Save(Overwrite=True)

@@ -1,0 +1,39 @@
+# Third-party references and large exported reports
+*.pdf
+
+# ANSYS Workbench generated/local files
+*.mechdat
+*.msh
+*.mshdb
+*.cas
+*.dat
+*.trn
+*.err
+*.out
+*.jou
+*.log
+*.lock
+*.project_cache
+*_files/dpall/
+*_files/user_files/
+*_files/backup/
+
+# CAD and office temporary files
+~$*
+*.bak
+*.tmp
+*.swp
+*.swo
+*.asv
+
+# SolidWorks local/backup files
+*.sldprt.bak
+*.sldasm.bak
+*.slddrw.bak
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
